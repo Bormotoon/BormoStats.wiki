@@ -1,0 +1,3 @@
+# BormoStats Wiki
+
+Initializing Wiki...
