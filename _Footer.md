@@ -1,0 +1,1 @@
+**BormoStats** (v1.8.0 · GPL-3.0) · [Репозиторий](https://github.com/Bormotoon/BormoStats) · [Документация Starlight](https://bormotoon.github.io/BormoStats/) · [Релизы](https://github.com/Bormotoon/BormoStats/releases) · [Поддержать проект](https://www.donationalerts.com/r/bormotoon)
