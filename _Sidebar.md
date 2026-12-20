@@ -4,14 +4,19 @@
 * [[Быстрый старт и установка|Quick-Start-and-Installation]]
 * [[Подключение маркетплейсов|Connecting-Marketplaces]]
 
-### 📊 Аналитика и экономика
+### 📘 Простые гайды по всем 27 разделам
+
+* [[1. Обзор, Продажи и РНП|Guide-Overview-and-Sales]]
+* [[2. Деньги, Прибыль, ДДС и Баланс|Guide-Money-and-Finance]]
+* [[3. Склад, Воронка, ABC/XYZ и PIM|Guide-Assortment-and-Funnel]]
+* [[4. Реклама, Биддер, Цены и Отзывы|Guide-Ads-Pricing-Reviews]]
+* [[5. История, Интеграции и Админ|Guide-Platform-and-Admin]]
+
+### ⚙️ Глубокое описание модулей
 
 * [[Аналитика и юнит-экономика v2|Analytics-and-Unit-Economics]]
 * [[Оперативный РНП и План-Факт|Operational-RNP-and-Plan-Fact]]
 * [[Финансовый блок «Финдиректор»|CFO-Financial-Suite]]
-
-### 🤖 Автоматизация и ERP
-
 * [[Цены, Репрайсер, Автобиддер v2 и Отзывы|Smart-Automation-Repricer-Bidder-Reviews]]
 * [[Интеграция с BormoSklad (BormoBridge)|BormoBridge-BormoSklad-Integration]]
 
